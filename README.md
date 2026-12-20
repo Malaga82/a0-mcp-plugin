@@ -1,6 +1,6 @@
 # a0-mcp-plugin
 
-[![CI](https://github.com/Malaga82/a0-mcp-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/Malaga82/a0-mcp-plugin/actions/workflows/ci.yml)
+[![CI](https://github.com/Malaga82/a0-mcp-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/Malaga82/a0-mcp-plugin/actions/workflows/ci.yml) [![A0 Lite Plugin](https://api.agent-zero.ai/lite/plugins/badge.svg?repo=malaga82/a0-mcp-plugin)](https://www.agent-zero.ai/p/lite/plugins/?repo=malaga82/a0-mcp-plugin)
 
 MCP client plugin for [A0 Lite](https://www.agent-zero.ai): MCP servers
 configured in `config.json` appear as tools of the model, named
