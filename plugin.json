@@ -1,6 +1,6 @@
 {
-  "name": "local/a0_mcp",
-  "title": "MCP",
+  "name": "a0_mcp",
+  "title": "A0 MCP",
   "description": "MCP client: servers configured in mcp.servers (stdio or HTTP) become tools of the model",
   "version": "0.1.0",
   "a0lite": ">=0.16",
