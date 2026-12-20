@@ -1,0 +1,14 @@
+{
+  "mcp": {
+    "servers": {
+      "filesystem": {
+        "command": "npx",
+        "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/serve"]
+      },
+      "remote": {
+        "url": "https://example.com/mcp",
+        "headers": {"Authorization": "Bearer $MY_TOKEN"}
+      }
+    }
+  }
+}
