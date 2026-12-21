@@ -1,5 +1,5 @@
 {
-  "name": "a0_mcp",
+  "name": "malaga82/a0_mcp_plugin",
   "title": "A0 MCP",
   "description": "MCP client: servers configured in mcp.servers (stdio or HTTP) become tools of the model",
   "version": "0.1.0",
